@@ -1,0 +1,87 @@
+version: "3.9"
+
+# Production overrides — use with:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+#
+# Note: !reset requires Docker Compose v2.24+
+
+services:
+  # ─── Nginx reverse proxy ──────────────────────────────────────────────────────
+  nginx:
+    build:
+      context: ./docker/nginx
+      dockerfile: Dockerfile
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - web
+      - api
+    networks:
+      - app-network
+
+  # ─── Web ──────────────────────────────────────────────────────────────────────
+  web:
+    restart: always
+    ports: !reset []
+    expose:
+      - "3000"
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: "1.0"
+        reservations:
+          memory: 256M
+          cpus: "0.25"
+
+  # ─── API ──────────────────────────────────────────────────────────────────────
+  api:
+    restart: always
+    ports: !reset []
+    expose:
+      - "4000"
+    deploy:
+      resources:
+        limits:
+          memory: 1G
+          cpus: "1.5"
+        reservations:
+          memory: 256M
+          cpus: "0.25"
+
+  # ─── PostgreSQL ───────────────────────────────────────────────────────────────
+  postgres:
+    restart: always
+    ports: !reset []
+    expose:
+      - "5432"
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: "1.0"
+
+  # ─── Redis ────────────────────────────────────────────────────────────────────
+  redis:
+    restart: always
+    ports: !reset []
+    expose:
+      - "6379"
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+          cpus: "0.5"
+
+  # ─── MinIO ───────────────────────────────────────────────────────────────────
+  minio:
+    restart: always
+    ports: !reset []
+    expose:
+      - "9000"
+    deploy:
+      resources:
+        limits:
+          memory: 512M
+          cpus: "1.0"

@@ -1,0 +1,67 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+// --- Sizes ---
+.sm {
+  height: 20px;
+  padding: 0 8px;
+  font-size: var(--font-size-xs);
+}
+
+.md {
+  height: 24px;
+  padding: 0 10px;
+  font-size: var(--font-size-sm);
+}
+
+// --- Variants ---
+.variant-default {
+  background-color: var(--color-bg-muted);
+  color: var(--color-text-secondary);
+}
+
+.variant-primary {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.variant-success {
+  background-color: var(--color-success-light);
+  color: var(--color-success);
+}
+
+.variant-warning {
+  background-color: var(--color-warning-light);
+  color: var(--color-warning);
+}
+
+.variant-danger {
+  background-color: var(--color-danger-light);
+  color: var(--color-danger);
+}
+
+// --- Dot ---
+.dotIndicator {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+.dot.sm {
+  padding-left: 6px;
+}
+
+.dot.md {
+  padding-left: 8px;
+}

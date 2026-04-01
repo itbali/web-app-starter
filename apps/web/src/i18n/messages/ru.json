@@ -1,0 +1,127 @@
+{
+  "common": {
+    "appName": "Совит",
+    "loading": "Загрузка...",
+    "error": "Что-то пошло не так",
+    "retry": "Повторить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "create": "Создать",
+    "search": "Поиск",
+    "back": "Назад",
+    "next": "Далее",
+    "submit": "Отправить",
+    "confirm": "Подтвердить"
+  },
+  "nav": {
+    "home": "Главная",
+    "dashboard": "Панель управления",
+    "settings": "Настройки",
+    "profile": "Профиль",
+    "logout": "Выйти"
+  },
+  "auth": {
+    "login": "Войти",
+    "register": "Регистрация",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "confirmPassword": "Подтвердите пароль",
+    "name": "Полное имя",
+    "forgotPassword": "Забыли пароль?",
+    "noAccount": "Нет аккаунта?",
+    "hasAccount": "Уже есть аккаунт?",
+    "loginTitle": "С возвращением",
+    "loginSubtitle": "Войдите в свой аккаунт, чтобы продолжить",
+    "registerTitle": "Создать аккаунт",
+    "registerSubtitle": "Начните с бесплатного аккаунта",
+    "errors": {
+      "emailRequired": "Укажите электронную почту",
+      "emailInvalid": "Введите корректный адрес электронной почты",
+      "passwordRequired": "Укажите пароль",
+      "passwordMin": "Пароль должен содержать минимум 8 символов",
+      "nameRequired": "Укажите имя",
+      "passwordMismatch": "Пароли не совпадают",
+      "invalidCredentials": "Неверный адрес электронной почты или пароль"
+    }
+  },
+  "dashboard": {
+    "title": "Панель управления",
+    "welcome": "С возвращением, {name}!",
+    "overview": "Обзор",
+    "recentActivity": "Последняя активность",
+    "stats": {
+      "totalUsers": "Всего пользователей",
+      "activeProjects": "Активные проекты",
+      "completedTasks": "Завершённые задачи",
+      "revenue": "Доход"
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Создавайте нечто удивительное",
+      "subtitle": "Современный стартовый шаблон веб-приложения со всем необходимым для быстрого начала.",
+      "cta": "Начать",
+      "ctaSecondary": "Узнать больше"
+    },
+    "features": {
+      "title": "Возможности",
+      "fast": {
+        "title": "Молниеносная скорость",
+        "description": "Создано на Next.js 15 для максимальной производительности и удобства разработки."
+      },
+      "secure": {
+        "title": "Безопасность по умолчанию",
+        "description": "Аутентификация, авторизация и лучшие практики безопасности уже встроены."
+      },
+      "i18n": {
+        "title": "Интернационализация",
+        "description": "Мультиязычная поддержка из коробки с next-intl."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Простые и прозрачные цены",
+    "subtitle": "Выберите тариф, который подходит вам и вашей команде. Никаких скрытых платежей.",
+    "monthly": "Ежемесячно",
+    "yearly": "Ежегодно",
+    "toggleBilling": "Переключить период оплаты",
+    "saveYearly": "Экономия 17%",
+    "popular": "Популярный",
+    "free": "Бесплатно",
+    "month": "месяц",
+    "year": "год",
+    "choosePlan": "Выбрать тариф",
+    "getStarted": "Начать",
+    "processing": "Обработка...",
+    "plans": {
+      "free.name": "Бесплатный",
+      "free.description": "Идеально для знакомства с платформой и базовых функций.",
+      "free.features.feature1": "До 3 проектов",
+      "free.features.feature2": "Базовая аналитика",
+      "free.features.feature3": "Поддержка сообщества",
+      "pro.name": "Про",
+      "pro.description": "Все необходимое для развития вашего бизнеса.",
+      "pro.features.feature1": "Неограниченные проекты",
+      "pro.features.feature2": "Расширенная аналитика",
+      "pro.features.feature3": "Приоритетная поддержка",
+      "pro.features.feature4": "Пользовательские интеграции",
+      "pro.features.feature5": "Командная работа",
+      "enterprise.name": "Корпоративный",
+      "enterprise.description": "Расширенные возможности для больших команд и организаций.",
+      "enterprise.features.feature1": "Все из тарифа Про",
+      "enterprise.features.feature2": "Персональный менеджер",
+      "enterprise.features.feature3": "Индивидуальный SLA",
+      "enterprise.features.feature4": "SSO / SAML",
+      "enterprise.features.feature5": "Журнал аудита",
+      "enterprise.features.feature6": "Развертывание on-premise"
+    }
+  },
+  "theme": {
+    "light": "Светлая",
+    "dark": "Тёмная",
+    "system": "Системная",
+    "toggle": "Переключить тему"
+  }
+}

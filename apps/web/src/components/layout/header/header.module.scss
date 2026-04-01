@@ -1,0 +1,65 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: $z-sticky;
+  height: $header-height;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(12px);
+  background: rgba(var(--color-bg), 0.9);
+}
+
+.inner {
+  @include flex-between;
+  height: 100%;
+  max-width: $breakpoint-xl;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+
+  @include desktop {
+    padding: 0 var(--space-6);
+  }
+}
+
+.left {
+  @include flex-row;
+  gap: var(--space-3);
+}
+
+.right {
+  @include flex-row;
+  gap: var(--space-2);
+}
+
+.logo {
+  font-size: var(--text-xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text);
+  text-decoration: none;
+  letter-spacing: var(--tracking-tight);
+
+  &:hover {
+    color: var(--color-primary);
+  }
+}
+
+.menuButton {
+  @include flex-center;
+  width: 36px;
+  height: 36px;
+  border-radius: $radius-md;
+  color: var(--color-text-secondary);
+  transition: background var(--transition-fast), color var(--transition-fast);
+
+  &:hover {
+    background: var(--color-surface-hover);
+    color: var(--color-text);
+  }
+
+  @include desktop {
+    display: none;
+  }
+}

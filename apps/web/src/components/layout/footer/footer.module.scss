@@ -1,0 +1,23 @@
+@use '../../../styles/variables' as *;
+@use '../../../styles/mixins' as *;
+
+.footer {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-secondary);
+}
+
+.inner {
+  @include flex-center;
+  max-width: $breakpoint-xl;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+
+  @include desktop {
+    padding: var(--space-6) var(--space-6);
+  }
+}
+
+.copyright {
+  font-size: var(--text-sm);
+  color: var(--color-text-tertiary);
+}

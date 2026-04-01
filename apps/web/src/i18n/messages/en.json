@@ -1,0 +1,127 @@
+{
+  "common": {
+    "appName": "Sovit",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "confirm": "Confirm"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "name": "Full name",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to your account to continue",
+    "registerTitle": "Create an account",
+    "registerSubtitle": "Get started with your free account",
+    "errors": {
+      "emailRequired": "Email is required",
+      "emailInvalid": "Enter a valid email address",
+      "passwordRequired": "Password is required",
+      "passwordMin": "Password must be at least 8 characters",
+      "nameRequired": "Name is required",
+      "passwordMismatch": "Passwords do not match",
+      "invalidCredentials": "Invalid email or password"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back, {name}!",
+    "overview": "Overview",
+    "recentActivity": "Recent Activity",
+    "stats": {
+      "totalUsers": "Total Users",
+      "activeProjects": "Active Projects",
+      "completedTasks": "Completed Tasks",
+      "revenue": "Revenue"
+    }
+  },
+  "landing": {
+    "hero": {
+      "title": "Build something amazing",
+      "subtitle": "A modern web application starter template with everything you need to get started quickly.",
+      "cta": "Get Started",
+      "ctaSecondary": "Learn More"
+    },
+    "features": {
+      "title": "Features",
+      "fast": {
+        "title": "Lightning Fast",
+        "description": "Built with Next.js 15 for optimal performance and developer experience."
+      },
+      "secure": {
+        "title": "Secure by Default",
+        "description": "Authentication, authorization, and security best practices built in."
+      },
+      "i18n": {
+        "title": "Internationalized",
+        "description": "Multi-language support out of the box with next-intl."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Simple, transparent pricing",
+    "subtitle": "Choose the plan that works best for you and your team. No hidden fees.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "toggleBilling": "Toggle billing period",
+    "saveYearly": "Save 17%",
+    "popular": "Most Popular",
+    "free": "Free",
+    "month": "month",
+    "year": "year",
+    "choosePlan": "Choose plan",
+    "getStarted": "Get started",
+    "processing": "Processing...",
+    "plans": {
+      "free.name": "Free",
+      "free.description": "Perfect for trying out the platform with basic features.",
+      "free.features.feature1": "Up to 3 projects",
+      "free.features.feature2": "Basic analytics",
+      "free.features.feature3": "Community support",
+      "pro.name": "Pro",
+      "pro.description": "Everything you need to grow your business.",
+      "pro.features.feature1": "Unlimited projects",
+      "pro.features.feature2": "Advanced analytics",
+      "pro.features.feature3": "Priority support",
+      "pro.features.feature4": "Custom integrations",
+      "pro.features.feature5": "Team collaboration",
+      "enterprise.name": "Enterprise",
+      "enterprise.description": "Advanced features for large teams and organizations.",
+      "enterprise.features.feature1": "Everything in Pro",
+      "enterprise.features.feature2": "Dedicated account manager",
+      "enterprise.features.feature3": "Custom SLA",
+      "enterprise.features.feature4": "SSO / SAML",
+      "enterprise.features.feature5": "Audit logs",
+      "enterprise.features.feature6": "On-premise deployment"
+    }
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "toggle": "Toggle theme"
+  }
+}
